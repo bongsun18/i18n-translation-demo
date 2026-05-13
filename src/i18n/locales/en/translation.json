@@ -1,0 +1,87 @@
+{
+  "common": {
+    "confirm": "Confirm",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "close": "Close",
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "retry": "Retry",
+    "yes": "Yes",
+    "no": "No",
+    "search": "Search",
+    "noResults": "No results found",
+    "required": "This field is required"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "settings": "Settings",
+    "profile": "Profile",
+    "logout": "Log out"
+  },
+  "auth": {
+    "login": {
+      "title": "Log In",
+      "email": "Email",
+      "password": "Password",
+      "submit": "Log In",
+      "forgotPassword": "Forgot your password?",
+      "signupLink": "Don't have an account? Sign up",
+      "error": {
+        "invalidCredentials": "Invalid email or password",
+        "emailRequired": "Please enter your email",
+        "passwordRequired": "Please enter your password"
+      }
+    },
+    "signup": {
+      "title": "Sign Up",
+      "name": "Name",
+      "email": "Email",
+      "password": "Password",
+      "confirmPassword": "Confirm Password",
+      "submit": "Sign Up",
+      "loginLink": "Already have an account? Log in",
+      "error": {
+        "emailExists": "This email is already registered",
+        "passwordMismatch": "Passwords do not match"
+      }
+    }
+  },
+  "modal": {
+    "deleteConfirm": {
+      "title": "Delete Confirmation",
+      "message": "Are you sure you want to delete? This action cannot be undone.",
+      "confirm": "Delete",
+      "cancel": "Cancel"
+    },
+    "unsavedChanges": {
+      "title": "Unsaved Changes",
+      "message": "You have unsaved changes. Are you sure you want to leave?",
+      "confirm": "Leave",
+      "cancel": "Stay"
+    }
+  },
+  "validation": {
+    "required": "{{field}} is required",
+    "minLength": "{{field}} must be at least {{min}} characters",
+    "maxLength": "{{field}} must be at most {{max}} characters",
+    "email": "Please enter a valid email address",
+    "passwordMismatch": "Passwords do not match"
+  },
+  "home": {
+    "title": "i18n Translation Structure Demo",
+    "subtitle": "Compare different translation structure patterns",
+    "changeLanguage": "Change Language",
+    "currentLanguage": "Current language: English"
+  },
+  "counter": {
+    "title": "Counter",
+    "increment": "Increment",
+    "decrement": "Decrement",
+    "reset": "Reset",
+    "count": "Current count: {{count}}"
+  }
+}
